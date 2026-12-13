@@ -1,0 +1,6 @@
+squ = (x*x for x in range(5))
+print(next(squ))
+print(next(squ))
+print(next(squ))
+print(next(squ))
+print(next(squ))
